@@ -1,0 +1,6 @@
+# Packages for the Streamlit app (app/app.py).
+# Use the same TensorFlow version as the Colab run (see requirements_colab.txt on Drive) so the saved weights load cleanly.
+tensorflow>=2.16
+streamlit>=1.30
+opencv-python-headless>=4.8
+numpy>=1.26
