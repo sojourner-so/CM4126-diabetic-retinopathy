@@ -1,5 +1,5 @@
 # Model weights
 
-Copy the fine-tuned EfficientNet-B0 weights here as `efficientnetb0_ft.weights.h5`.
+`efficientnetb0_ft.weights.h5` holds the fine-tuned EfficientNet-B0 weights from the notebook (Section 4.2), copied from `MyDrive/CM4126/runs/efficientnetb0_ft/best.weights.h5` on Google Drive. The app (`app/app.py`) loads them from this folder.
 
-They are saved by the notebook (Section 4.2) at `MyDrive/CM4126/runs/efficientnetb0_ft/best.weights.h5` on Google Drive. The file is about 16 MB, well under GitHub's 100 MB limit, so it can be committed to this repository so that the app runs straight after cloning.
+The file is about 33 MB because it also stores the optimiser state saved during training. The app uses only the model weights.

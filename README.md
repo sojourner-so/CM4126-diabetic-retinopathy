@@ -38,7 +38,7 @@ The dataset is not included in this repository, because the APTOS 2019 data are 
 
 ## Running the app
 
-1. Copy the fine-tuned weights from `MyDrive/CM4126/runs/efficientnetb0_ft/best.weights.h5` to `models/efficientnetb0_ft.weights.h5`.
+1. The fine-tuned weights are already in this repository (`models/efficientnetb0_ft.weights.h5`), so nothing needs to be copied.
 2. Install the packages and start the app:
 
 ```bash
